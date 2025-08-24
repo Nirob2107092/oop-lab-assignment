@@ -1,0 +1,8 @@
+class BankAccount{
+int accountNumber;
+string[] accountHolderName;
+int balance;
+public:
+int deposit(){}
+int double(){} 
+}
