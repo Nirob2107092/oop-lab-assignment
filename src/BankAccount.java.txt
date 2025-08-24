@@ -3,6 +3,10 @@ int accountNumber;
 string[] accountHolderName;
 int balance;
 public:
-int deposit(){}
-int double(){} 
+double deposit(){}
+ double withdraw(){} 
+checkbalance(){}
+
+double calculateInterest(double rate){}
+
 }
